@@ -407,3 +407,24 @@ body{font-family:"DM Sans",Arial,sans-serif}
 .class-card p{margin:7px 0}
 .class-card .btn{margin-top:14px}
 @media(max-width:600px){.hero-grid{padding:48px 0}.hero-news-card{min-height:0}}
+
+/* Next cleanup batch */
+.more-programs{margin-top:34px;padding:28px;background:#faf5fd;border:1px solid #eadff0;border-radius:20px;text-align:center}
+.more-programs h3{font-family:"Playfair Display",Georgia,serif;font-size:28px;margin:0 0 18px}
+.more-programs-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.more-programs-grid div{background:#fff;border-radius:14px;padding:18px 14px;border-top:4px solid var(--green)}
+.more-programs-grid strong,.more-programs-grid span{display:block}
+.more-programs-grid span{color:#665d6b;font-size:14px;margin-top:5px}
+.more-programs p{margin:18px 0 0;color:#665d6b}
+.more-programs a{color:var(--purple);font-weight:800}
+.class-grid{align-items:stretch}
+.class-card{display:flex;flex-direction:column}
+.class-card .btn{align-self:flex-start;margin-top:auto}
+.recognition-grid{align-items:stretch}
+#institution{padding:56px 20px!important}
+.section-heading{margin-bottom:34px}
+.footer-contact p{margin:4px 0}
+.footer-contact a{color:#d8cfe0}
+.footer-links a{font-weight:700}
+@media(max-width:900px){.more-programs-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.more-programs-grid{grid-template-columns:1fr}.footer-inner{text-align:center}}
