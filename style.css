@@ -393,3 +393,17 @@ body{font-family:"DM Sans",Arial,sans-serif}
     display: block;
     margin: 15px auto;
 }
+
+/* Homepage cleanup: tighter spacing and clearer scanning */
+.links{gap:22px}
+.hero{min-height:0}
+.hero-grid{padding:64px 0}
+.hero-news-card{min-height:0}
+.hero-news-card img{width:min(240px,75%)}
+.section{padding:64px 0}
+.portal-section{padding:64px 0}
+.recognition-section{padding:56px 0}
+.program-card p{min-height:0}
+.class-card p{margin:7px 0}
+.class-card .btn{margin-top:14px}
+@media(max-width:600px){.hero-grid{padding:48px 0}.hero-news-card{min-height:0}}
