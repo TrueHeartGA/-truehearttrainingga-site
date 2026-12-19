@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /student-portal.html
+
+Sitemap: https://truehearttrainingga.site/sitemap.xml
