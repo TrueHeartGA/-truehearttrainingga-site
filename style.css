@@ -460,6 +460,7 @@ body{font-family:"DM Sans",Arial,sans-serif}
 .date-list li{background:#faf8fc;border-left:4px solid var(--green);border-radius:8px;padding:13px 18px;font-size:17px}
 .class-cta{background:linear-gradient(120deg,#faf5fd,#f4f9e9);border-radius:20px;padding:34px;margin:45px 0 25px;text-align:center}
 .class-cta h2{margin-top:0}
+.class-body a.btn.primary,.class-cta a.btn.primary,.reviews-box a.btn.primary{color:#fff}
 .reviews-box{background:#fff;border:1px solid #ece7ef;border-top:6px solid #c9a227;border-radius:18px;padding:30px;text-align:center;box-shadow:var(--shadow);margin:30px 0}
 .reviews-box .stars{color:#c9a227;font-size:30px;letter-spacing:4px;margin:0}
 .other-classes{text-align:center;font-size:15px}
