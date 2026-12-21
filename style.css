@@ -471,3 +471,7 @@ body{font-family:"DM Sans",Arial,sans-serif}
 .price-list span{display:block;color:#6a6070;font-size:15px;margin-top:2px}
 .price-list b{font-size:26px;color:var(--purple);white-space:nowrap}
 @media(max-width:800px){.fact-grid{grid-template-columns:1fr 1fr}.class-hero{padding:48px 0 40px}}
+
+/* Recognition award symbols */
+.recognition-card .award-symbol{display:block;width:116px;height:128px;object-fit:contain;margin:8px auto 4px}
+.recognition-card img.meritly-seal{width:120px;height:120px;margin-top:10px}
