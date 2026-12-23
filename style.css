@@ -518,3 +518,17 @@ summary{cursor:pointer}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .card:hover,.program-card:hover,.primary:hover,.links a:last-child:hover{transform:none}
 }
+
+/* ============================================================
+   Jotform chat accessibility wrapper — Dec 23, 2026
+   Hides Jotform's non-focusable avatar/tooltip; the accessible
+   launcher button is built by chat-accessibility.js.
+   ============================================================ */
+[id^="JotformAgent-"] .ai-agent-chat-avatar-container{display:none!important}
+.th-chat-launcher{position:fixed;right:16px;bottom:16px;z-index:1001;min-height:52px;max-width:calc(100vw - 32px);padding:14px 22px;border:3px solid #2e7d32;border-radius:999px;background:#642cc7;color:#fff;font:inherit;font-weight:800;font-size:16px;line-height:1.2;cursor:pointer;box-shadow:0 6px 20px rgba(36,21,46,.35)}
+.th-chat-launcher:hover{background:#5423ab}
+.th-chat-launcher:focus-visible{outline:3px solid #24152e;outline-offset:3px;box-shadow:0 0 0 7px #cde86b}
+.th-chat-launcher--hidden-open{display:none}
+@media(max-width:640px){.th-chat-launcher{right:12px;bottom:12px;min-height:52px;padding:12px 18px;font-size:15px}}
+footer{padding-bottom:88px}
+@media(max-width:640px){footer{padding-bottom:84px}}
