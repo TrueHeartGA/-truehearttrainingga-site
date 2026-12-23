@@ -475,3 +475,46 @@ body{font-family:"DM Sans",Arial,sans-serif}
 /* Recognition award symbols */
 .recognition-card .award-symbol{display:block;width:116px;height:128px;object-fit:contain;margin:8px auto 4px}
 .recognition-card img.meritly-seal{width:120px;height:120px;margin-top:10px}
+
+
+/* ============================================================
+   Accessibility fixes — Dec 23, 2026
+   WCAG 2.1 AA targets: contrast, focus visible, skip link,
+   sticky-header offset, reduced motion, target size, link ID.
+   ============================================================ */
+:root{--green-text:#4a700c;--gold-text:#7a6200}
+html{scroll-padding-top:132px}
+section[id],.anchor-target{scroll-margin-top:132px}
+@media(max-width:1100px){html{scroll-padding-top:104px}section[id],.anchor-target{scroll-margin-top:104px}}
+.skip-link{position:absolute;left:16px;top:-64px;z-index:1000;background:#24152e;color:#fff;font-weight:800;padding:14px 20px;border-radius:0 0 10px 10px;transition:top .15s ease}
+.skip-link:focus{top:0;color:#fff}
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+:focus-visible{outline:3px solid #7017a8;outline-offset:2px;box-shadow:0 0 0 6px #cde86b;border-radius:4px}
+main:focus{outline:none}
+/* Contrast: small green/gold text darkened to >=4.5:1 on light backgrounds */
+.eyebrow,.hero-card p,.checks,.fact-grid strong,.about-stat span,.recognition-card strong,.hero-card-content>span,.kickoff-line{color:var(--green-text)}
+.light{color:var(--green-text);border-color:var(--green-text)}
+.date-badge{color:#466b0b}
+.program-number{color:#5f6656}
+.reviews-box .stars{color:var(--gold-text)}
+.catalog-label{color:var(--green-text)}
+.contact .eyebrow,.staff-portal .eyebrow{color:#b9df53}
+.hero-lead a,.hero-phone a{color:var(--purple);text-decoration:underline;text-underline-offset:3px}
+/* Links in text identified by more than color */
+.class-body a:not(.btn),.faq-grid a,.portal-help a,.more-programs a,.community-line a,
+footer a,.footer-contact a,.footer-links a,.contact-details a,.catalog-footer a,.register-note a,.hero-card-content a{
+  text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+.links a,.btn,.brand,.catalog-button{text-decoration:none}
+/* Target size (WCAG 2.5.8 AA minimum 24px; aim larger) */
+.menu{min-width:48px;min-height:48px}
+.links a{padding-top:10px;padding-bottom:10px}
+footer a,.footer-links a{display:inline-block;padding:7px 3px}
+.program-card a,.card a,.class-card a:not(.btn){display:inline-block;padding:8px 2px}
+.faq-grid summary{padding:8px 2px;min-height:40px}
+summary{cursor:pointer}
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .card:hover,.program-card:hover,.primary:hover,.links a:last-child:hover{transform:none}
+}

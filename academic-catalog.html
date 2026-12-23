@@ -42,7 +42,7 @@
 }
 
 .catalog-label {
-    color: #689f16;
+    color: #4a700c;
     font-weight: bold;
     letter-spacing: 2px;
     font-size: 13px;
@@ -195,6 +195,7 @@
 </head>
 
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <header class="header">
     <div class="container nav">
@@ -202,17 +203,18 @@
             <img src="logo.jpeg" alt="True Heart Training GA">
         </a>
 
-        <nav class="links">
+        <button type="button" class="menu" aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> Menu</button>
+        <nav class="links" id="primary-navigation" aria-label="Primary">
             <a href="index.html">Home</a>
             <a href="index.html#programs">Programs</a>
             <a href="index.html#upcoming">Classes</a>
-            <a href="academic-catalog.html">Academic Catalog</a>
+            <a href="academic-catalog.html" aria-current="page">Academic Catalog</a>
             <a href="index.html#contact">Contact</a>
         </nav>
     </div>
 </header>
 
-<main class="catalog">
+<main id="main-content" tabindex="-1" class="catalog">
 <div class="catalog-container">
 
 <section class="catalog-hero">
@@ -355,7 +357,7 @@
 
             <ul>
                 <li>Program length: 4 days</li>
-                <li>Tuition: $375 in full, or $187.50 Initial Tuition Payment with $187.50 balance before class</li>
+                <li>Tuition: $375, paid in full at registration</li>
                 <li>Must be a CNA in Georgia</li>
                 <li>Must have no adverse findings on the Georgia Nurse Aide Registry</li>
                 <li>Taught by an RN or LPN</li>
@@ -520,18 +522,18 @@
     </p>
 
     <p>
-        Phone: 470-639-9498
+        Phone: <a href="tel:14706399498">470-639-9498</a>
     </p>
 
     <p>
-        Email: truehearttrainingga@gmail.com
+        Email: <a href="mailto:truehearttrainingga@gmail.com">truehearttrainingga@gmail.com</a>
     </p>
 
     <p>
         Website: www.truehearttrainingga.site
     </p>
 
-    <p><a href="https://www.facebook.com/TrueheartGA" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@truehearttrainingga" target="_blank" rel="noopener">TikTok</a></p>
+    <p><a href="https://www.facebook.com/TrueheartGA" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in new tab)</span></a> · <a href="https://www.tiktok.com/@truehearttrainingga" target="_blank" rel="noopener noreferrer">TikTok<span class="visually-hidden"> (opens in new tab)</span></a></p>
 
     <a href="index.html" class="catalog-button">
         Return to Homepage
@@ -541,6 +543,14 @@
 </div>
 </main>
 
-<p style="text-align:center"><a href="privacy-policy.html">Privacy Policy</a></p>
+<footer><p style="text-align:center"><a href="privacy-policy.html">Privacy Policy</a> · <a href="accessibility.html">Accessibility</a></p></footer>
+<script>
+(function(){var b=document.querySelector('.menu'),n=document.getElementById('primary-navigation');if(!b||!n)return;
+function set(open){n.classList.toggle('open',open);b.setAttribute('aria-expanded',open?'true':'false');}
+b.addEventListener('click',function(){set(!n.classList.contains('open'));});
+n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){set(false);b.focus();}});
+})();
+</script>
 </body>
 </html>

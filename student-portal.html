@@ -18,10 +18,12 @@
 <link rel="icon" href="logo.jpeg">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="header">
   <div class="container nav">
-    <a href="index.html" class="brand"><img src="logo.jpeg" alt="True Heart Training Healthcare Education logo"></a>
-    <nav class="links">
+    <a href="index.html" class="brand"><img src="logo.jpeg" alt="True Heart Training GA — home"></a>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> Menu</button>
+        <nav class="links" id="primary-navigation" aria-label="Primary">
       <a href="index.html">Home</a>
       <a href="index.html#programs">Programs</a>
       <a href="index.html#upcoming">Classes</a>
@@ -33,7 +35,7 @@
   </div>
 </header>
 
-<main>
+<main id="main-content" tabindex="-1">
 <section class="portal-page">
   <div class="container">
     <a class="back-link" href="index.html">← Back to True Heart Training GA</a>
@@ -44,13 +46,13 @@
     </div>
     <div class="portal-grid">
       <article class="portal-card">
-        <div class="portal-icon">💚</div>
+        <div class="portal-icon" aria-hidden="true">💚</div>
         <h2>PCA Student Classroom</h2>
         <p>Access your Personal Care Aide course materials, assignments and announcements.</p>
         <p><strong>Enrolled students:</strong> use the classroom link from your instructor, or call <a href="tel:14706399498">470-639-9498</a>.</p>
       </article>
       <article class="portal-card">
-        <div class="portal-icon">💊</div>
+        <div class="portal-icon" aria-hidden="true">💊</div>
         <h2>Med Tech Student Classroom</h2>
         <p>Access your Medication Aide / Med Tech course materials, assignments and announcements.</p>
         <p><strong>Enrolled students:</strong> use the classroom link from your instructor, or call <a href="tel:14706399498">470-639-9498</a>.</p>
@@ -69,7 +71,15 @@
     <img src="logo.jpeg" alt="True Heart Training GA">
     <p>© 2026 True Heart Training GA. All rights reserved.</p>
   </div>
-<p style="text-align:center"><a href="privacy-policy.html">Privacy Policy</a></p>
+<p style="text-align:center"><a href="privacy-policy.html">Privacy Policy</a> · <a href="accessibility.html">Accessibility</a></p>
 </footer>
+<script>
+(function(){var b=document.querySelector('.menu'),n=document.getElementById('primary-navigation');if(!b||!n)return;
+function set(open){n.classList.toggle('open',open);b.setAttribute('aria-expanded',open?'true':'false');}
+b.addEventListener('click',function(){set(!n.classList.contains('open'));});
+n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){set(false);b.focus();}});
+})();
+</script>
 </body>
 </html>
