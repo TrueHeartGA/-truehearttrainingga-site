@@ -532,3 +532,11 @@ summary{cursor:pointer}
 @media(max-width:640px){.th-chat-launcher{right:12px;bottom:12px;min-height:52px;padding:12px 18px;font-size:15px}}
 footer{padding-bottom:88px}
 @media(max-width:640px){footer{padding-bottom:84px}}
+
+/* Jim balance payment (Dec 24, 2026) */
+.btn.payment{background:#3f6208;color:#fff;box-shadow:0 10px 25px rgba(63,98,8,.28)}
+.btn.payment:hover{background:#355406}
+.hero-payment-note{font-size:16px;font-weight:600;color:#4a3d52;margin:0 auto 14px;max-width:680px}
+.hero-payment-note a{color:var(--purple);font-weight:800;text-decoration:underline}
+.portal-card.payment-card{grid-column:1/-1;border-top-color:#3f6208}
+.portal-card.payment-card p a{color:var(--purple);font-weight:800;text-decoration:underline}
